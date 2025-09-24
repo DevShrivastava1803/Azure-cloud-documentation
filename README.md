@@ -119,3 +119,15 @@ public static class SimpleEmailFunction
         return new OkObjectResult("Email sent.");
     }
 }
+```
+
+# Function App
+
+An Azure Function = a single unit of execution.
+
+A Function App = container that groups multiple functions together.
+
+This grouping provides:
+- Shared context
+- Easier management
+- Efficient scaling
